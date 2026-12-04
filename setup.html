@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Voice Navigator setup</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #1b1b1b; }
+  button { font: inherit; padding: 10px 18px; border-radius: 8px; border: 0; background: #1a73e8; color: #fff; cursor: pointer; }
+  #status { margin-left: 12px; font-weight: 600; }
+  table { border-collapse: collapse; width: 100%; margin-top: 8px; }
+  td, th { text-align: left; padding: 6px 10px; border-bottom: 1px solid #ddd; vertical-align: top; }
+  code { background: #f1f3f4; padding: 1px 6px; border-radius: 4px; }
+  @media (prefers-color-scheme: dark) { body { background: #202124; color: #e8eaed; } td, th { border-color: #444; } code { background: #3c4043; } }
+</style>
+<h1>Voice Navigator setup</h1>
+<p><strong>Step 1.</strong> Allow microphone access once for this extension:</p>
+<p><button id="grant">Grant microphone access</button><span id="status"></span></p>
+<p><strong>Step 2.</strong> Click the extension's toolbar icon. The badge shows <code>ON</code> when it is listening.</p>
+<p>Speech is transcribed by Chrome's built-in recognition, which sends audio to Google's servers, so you need an internet connection.</p>
+
+<h2>Commands</h2>
+<table>
+<tr><th>Say</th><th>Does</th></tr>
+<tr><td><code>scroll down</code> / <code>scroll up</code></td><td>Continuous smooth scroll</td></tr>
+<tr><td><code>stop</code></td><td>Stop scrolling</td></tr>
+<tr><td><code>faster</code> / <code>slower</code></td><td>Adjust scroll speed</td></tr>
+<tr><td><code>page down</code> / <code>page up</code></td><td>Jump one screen</td></tr>
+<tr><td><code>scroll to top</code> / <code>scroll to bottom</code></td><td>Jump to ends</td></tr>
+<tr><td><code>tab right</code> / <code>tab left</code></td><td>Next / previous tab (wraps around)</td></tr>
+<tr><td><code>tab 3</code></td><td>Go to the 3rd tab</td></tr>
+<tr><td><code>close tab</code>, <code>new tab</code> (or <code>open tab</code>), <code>reopen tab</code></td><td>Tab management</td></tr>
+<tr><td><code>go back</code>, <code>go forward</code>, <code>reload</code></td><td>Navigation</td></tr>
+<tr><td><code>zoom in</code>, <code>zoom out</code>, <code>reset zoom</code></td><td>Page zoom</td></tr>
+<tr><td><code>show links</code></td><td>Numbers every clickable item on screen</td></tr>
+<tr><td><code>click 12</code> (or just <code>12</code>)</td><td>Click item 12 (text fields get focused)</td></tr>
+<tr><td><code>hide links</code></td><td>Remove the numbers</td></tr>
+<tr><td><code>type hello world</code>, <code>submit</code></td><td>Type into the focused field, press Enter</td></tr>
+<tr><td><code>search for cats</code></td><td>Google search in the current tab</td></tr>
+<tr><td><code>pause listening</code> / <code>wake up</code></td><td>Mute commands while you talk to someone</td></tr>
+</table>
+<script src="setup.js"></script>
+</html>
